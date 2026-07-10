@@ -1,0 +1,28 @@
+this is main documentation file of any packagse or module
+readme.txt can be readme.md (markdown
+markdown is jupyter notebool ,LLMs,github,streamlite
+markdown is inspired html like in html we have formatting ,heading tabl
+list, images similarly if you want to dodument some information
+then we use markdown
+
+         SGML(standard general markkup language)
+--------------------------------------------------------------------------
+----------------------------------------------------------------------------
+HTML                  XML
+
+1.respomsible for presentation    2.data transport it store the data.
+JSON:it is technique of data in from javascript oblject 
+javascript object notation
+
+interoperability:----
+=========================================
+{key:value}:object ---->python dictionary
+"awnish":string------>str
+null :null object -------->none
+boolean :true or false----------> trure or false
+10:int----------->int
+10.5:float-------->float
+[]:arrr----->lsit
+[
+    {"name":"shuaib","rolno":10001,"class":"btech":}
+]
